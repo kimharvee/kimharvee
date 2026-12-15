@@ -1,1403 +1,543 @@
 <!DOCTYPE html>
-<html lang="en" prefix="og: https://ogp.me/ns#">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f8f8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1214" media="(prefers-color-scheme: dark)">
 
-  <!-- ─────────────── SEO ─────────────── -->
-  <title>Harvee T. Agravante — Technical Service Manager & IT Systems Architect · Bangkok</title>
-  <meta name="description" content="Harvee T. Agravante — Technical Service Manager, full-stack engineer, and published science-education researcher in Bangkok. Sole architect of the Oneness ERP at erp.oneness.ac.th across 3 campuses. PEMJ 2026, Vol. 54(4)." />
-  <meta name="keywords" content="Harvee Agravante, Harvee T. Agravante, Technical Service Manager Bangkok, IT systems architect Thailand, Oneness Bilingual School, kimharvee, PEMJ, Spiral Progression Approach, Aruba Central, ZKBio Zlink, Next.js Thailand" />
-  <meta name="author" content="Harvee T. Agravante" />
-  <link rel="canonical" href="https://kimharvee.github.io/" />
+<title>Harvee Agravante — Sole developer of TARA, Bangkok</title>
+<meta name="description" content="Harvee Agravante — full-stack engineer in Bangkok. Sole developer of TARA, a school information system for 3 campuses and 473 user accounts, with 16,883 automated tests behind every release.">
+<meta name="author" content="Harvee Agravante">
+<link rel="canonical" href="https://kimharvee.github.io/kimharvee/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5c57'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EHA%3C/text%3E%3C/svg%3E">
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Harvee T. Agravante — Technical Service Manager & IT Systems Architect" />
-  <meta property="og:description" content="Sole architect of the Oneness ERP across 3 campuses. Full-stack engineer, network deployment, peer-reviewed researcher. Bangkok, Thailand." />
-  <meta property="og:url" content="https://kimharvee.github.io/" />
-  <meta property="og:site_name" content="Harvee T. Agravante" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="profile:first_name" content="Harvee" />
-  <meta property="profile:last_name" content="Agravante" />
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Harvee Agravante — Sole developer of TARA, Bangkok">
+<meta property="og:description" content="Sole developer of TARA, a school information system for 3 campuses: 4,135 commits, 781 merged pull requests, 16,883 automated tests before every release.">
+<meta property="og:url" content="https://kimharvee.github.io/kimharvee/">
+<meta property="og:site_name" content="Harvee Agravante">
+<meta property="og:locale" content="en_US">
+<meta property="profile:first_name" content="Harvee">
+<meta property="profile:last_name" content="Agravante">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Harvee Agravante — Sole developer of TARA, Bangkok">
+<meta name="twitter:description" content="Sole developer of TARA, a school information system for 3 campuses, with 16,883 automated tests before every release.">
 
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Harvee T. Agravante — Technical Service Manager · Bangkok" />
-  <meta name="twitter:description" content="Sole architect of the Oneness ERP. Full-stack engineer + peer-reviewed researcher." />
-
-  <!-- JSON-LD: Person + ScholarlyArticle -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Harvee T. Agravante",
-    "alternateName": ["Harvee Tayos Agravante", "H. T. Agravante", "kimharvee"],
-    "jobTitle": "Technical Service Manager · IT Systems Architect",
-    "worksFor": {
-      "@type": "EducationalOrganization",
-      "name": "Oneness Bilingual School",
-      "url": "https://erp.oneness.ac.th"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Bangkok",
-      "addressCountry": "TH"
-    },
-    "alumniOf": [
-      { "@type": "CollegeOrUniversity", "name": "Marinduque State University" },
-      { "@type": "CollegeOrUniversity", "name": "University of Negros Occidental — Recoletos" }
-    ],
-    "sameAs": [
-      "https://github.com/kimharvee",
-      "https://linkedin.com/in/kimharvee",
-      "https://orcid.org/0009-0009-2864-6082"
-    ],
-    "url": "https://kimharvee.github.io/"
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
-    "headline": "Spiral Progression Approach in English-Medium Science Instruction",
-    "author": [
-      { "@type": "Person", "name": "Harvee T. Agravante" },
-      { "@type": "Person", "name": "Panchito M. Labay" }
-    ],
-    "datePublished": "2026",
-    "isPartOf": {
-      "@type": "Periodical",
-      "name": "Psychology and Education: A Multidisciplinary Journal",
-      "issn": "2822-4353"
-    },
-    "volumeNumber": "54",
-    "issueNumber": "4"
-  }
-  </script>
-
-  <!-- Fonts: editorial display + literary serif + technical mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Harvee Agravante",
+  "givenName": "Harvee",
+  "familyName": "Agravante",
+  "jobTitle": "Sole developer and IT Officer",
+  "email": "mailto:kimril@pm.me",
+  "url": "https://kimharvee.github.io/kimharvee/",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Nonthaburi",
+    "addressCountry": "TH"
+  },
+  "worksFor": {
+    "@type": "EducationalOrganization",
+    "name": "Oneness Bilingual School"
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Marinduque State University" },
+    { "@type": "CollegeOrUniversity", "name": "University of Negros Occidental – Recoletos" }
+  ],
+  "knowsLanguage": ["English", "Filipino", "Thai", "Spanish"],
+  "sameAs": [
+    "https://github.com/kimharvee",
+    "https://linkedin.com/in/kimharvee"
+  ]
+}
+</script>
 
 <style>
-  /* ═══════════════════════════════════════════════════════════════════
-     WARM EDITORIAL — newspaper aesthetic
-     Cream/ivory, deep navy, warm amber. Generous whitespace, asymmetric rule lines.
-     ═══════════════════════════════════════════════════════════════════ */
+:root{
+  --bg:#f8f8f6;
+  --surface:#ffffff;
+  --surface-2:#f1f1ee;
+  --text:#15181c;
+  --text-2:#3d434b;
+  --muted:#5b616b;
+  --line:#e3e3df;
+  --accent:#0f5c57;
+  --accent-ink:#ffffff;
+  --accent-soft:#e5efed;
+  --focus:#0f5c57;
+  --radius:14px;
+  --maxw:1080px;
+  --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f1214;
+    --surface:#161a1d;
+    --surface-2:#1b2023;
+    --text:#ecedee;
+    --text-2:#c9ccd0;
+    --muted:#a0a6ad;
+    --line:#2a3035;
+    --accent:#5fc6b8;
+    --accent-ink:#0b1513;
+    --accent-soft:#16302d;
+    --focus:#7fd8cb;
+  }
+}
 
-  :root {
-    /* Palette */
-    --paper:        #f7f1e3;   /* warm cream */
-    --paper-2:      #efe7d2;   /* darker cream for panels */
-    --paper-3:      #e7decb;   /* darkest cream — section dividers */
-    --ink:          #1a2238;   /* deep navy — primary text */
-    --ink-2:        #2d3554;   /* secondary text */
-    --ink-soft:     #5c6478;   /* muted text */
-    --rule:         #c8bfa6;   /* hairline rule */
-    --rule-strong:  #8a8268;
-    --amber:        #b8761f;   /* warm amber accent */
-    --amber-deep:   #8a5614;
-    --amber-glow:   rgba(184, 118, 31, 0.12);
-    --crimson:      #9a3324;   /* secondary accent — used very sparingly */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (prefers-reduced-motion: no-preference){ html{scroll-behavior:smooth} }
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:var(--sans);font-size:1.0625rem;line-height:1.65;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  overflow-wrap:break-word;
+}
+a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+h1,h2,h3,h4,h5{line-height:1.2;margin:0;letter-spacing:-.015em}
+p{margin:0 0 1rem}
+ul,ol{margin:0;padding:0}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.5rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-    /* Type */
-    --font-display: 'Fraunces', 'Times New Roman', serif;
-    --font-body:    'Lora', Georgia, serif;
-    --font-mono:    'JetBrains Mono', 'Courier New', monospace;
+.skip{position:absolute;left:1rem;top:-100px;z-index:100;background:var(--accent);color:var(--accent-ink);padding:.6rem 1rem;border-radius:8px;font-weight:600;text-decoration:none}
+.skip:focus{top:1rem}
 
-    /* Spacing scale */
-    --space-1: .25rem;
-    --space-2: .5rem;
-    --space-3: 1rem;
-    --space-4: 1.5rem;
-    --space-5: 2.5rem;
-    --space-6: 4rem;
-    --space-7: 6rem;
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  -webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+@supports not (background: color-mix(in srgb, red 50%, transparent)){ .site-header{background:var(--bg)} }
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:0 1.5rem;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:650;color:var(--text);text-decoration:none;letter-spacing:-.01em;padding:.75rem 0}
+.nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:0 1.25rem}
+.nav a{color:var(--text-2);text-decoration:none;font-size:.9375rem;display:inline-block;padding:.6rem 0}
+.nav a:hover{color:var(--accent)}
 
-    /* Layout */
-    --max-w: 1180px;
-  }
+/* hero */
+.hero{padding:5.5rem 0 4.5rem}
+.eyebrow{font-size:.875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:1.25rem}
+.hero h1{font-size:clamp(2.6rem, 7vw, 4.5rem);font-weight:720;letter-spacing:-.035em;line-height:1.02}
+.lede{font-size:clamp(1.2rem, 2.4vw, 1.5rem);line-height:1.45;color:var(--text-2);max-width:42ch;margin:1.5rem 0 0}
+.open-to{color:var(--muted);font-size:1rem;margin:1.25rem 0 0;max-width:62ch}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.25rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  min-height:48px;padding:.75rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:1rem;text-decoration:none;border:1px solid transparent;
+  transition:background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:color-mix(in srgb, var(--accent) 86%, var(--text))}
+.btn-ghost{border-color:var(--line);color:var(--text);background:var(--surface)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn svg{width:18px;height:18px;flex:none}
 
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+.proof{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:3.5rem}
+.proof li{background:var(--surface);padding:1.5rem 1.5rem 1.4rem}
+.proof .num{display:block;font-size:clamp(1.9rem,4vw,2.5rem);font-weight:700;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.proof .lbl{display:block;color:var(--muted);font-size:.9375rem;margin-top:.4rem;line-height:1.45}
 
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+/* sections */
+section{scroll-margin-top:72px}
+.section{padding:5rem 0;border-top:1px solid var(--line)}
+.section-head{display:grid;gap:.6rem;margin-bottom:2.5rem;max-width:62ch}
+.kicker{font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.section h2{font-size:clamp(1.75rem,3.4vw,2.35rem);font-weight:700}
+.section-head p{color:var(--text-2);margin:0}
 
-  body {
-    background: var(--paper);
-    color: var(--ink);
-    font-family: var(--font-body);
-    font-size: 17px;
-    line-height: 1.65;
-    /* Paper grain texture — subtle */
-    background-image:
-      radial-gradient(circle at 1px 1px, rgba(26, 34, 56, 0.04) 1px, transparent 0),
-      radial-gradient(circle at 13px 7px, rgba(184, 118, 31, 0.025) 1px, transparent 0);
-    background-size: 24px 24px, 31px 31px;
-    overflow-x: hidden;
-  }
+/* case study */
+.case{background:var(--surface);border:1px solid var(--line);border-radius:calc(var(--radius) + 6px);padding:clamp(1.35rem,4vw,3rem)}
+.case-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 2rem;padding-bottom:1.75rem;border-bottom:1px solid var(--line)}
+.case-top h3{font-size:clamp(1.5rem,3vw,2rem);font-weight:700}
+.case-top .role{color:var(--muted);font-size:.9375rem;margin:.35rem 0 0}
+.tag{display:inline-block;font-size:.8125rem;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:.3rem .75rem;border-radius:999px}
+.case-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem 3.5rem;padding-top:2rem}
+.case h4{font-size:.8125rem;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .85rem}
+.case h4.spaced{margin-top:2.75rem}
+.case p{color:var(--text-2)}
+.list{list-style:none}
+.list li{position:relative;padding-left:1.15rem;margin-bottom:.6rem;color:var(--text-2)}
+.list li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
 
-  ::selection { background: var(--amber); color: var(--paper); }
+.stats{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0 0 .9rem}
+.stat{background:var(--surface-2);border-radius:12px;padding:1.15rem 1.25rem}
+.stat b{display:block;font-size:1.6rem;font-weight:700;letter-spacing:-.025em;font-variant-numeric:tabular-nums;line-height:1.15}
+.stat span{display:block;color:var(--muted);font-size:.9rem;margin-top:.2rem}
+.case p.note{color:var(--muted);font-size:.875rem;margin:0}
 
-  a { color: var(--amber-deep); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .2s; }
-  a:hover { border-bottom-color: var(--amber); }
+.principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.principle{border:1px solid var(--line);border-radius:12px;padding:1.4rem 1.4rem .5rem}
+.principle h5{font-size:1.05rem;font-weight:650;margin:0 0 .6rem;letter-spacing:-.01em}
+.principle p{font-size:.95rem;line-height:1.6}
 
-  /* ─────────────── MASTHEAD ─────────────── */
-  .masthead {
-    border-bottom: 3px double var(--ink);
-    padding: var(--space-4) var(--space-4) var(--space-3);
-    max-width: var(--max-w);
-    margin: 0 auto;
-  }
+.ai-note{margin-top:1.25rem;padding:1.25rem 1.4rem;border-left:3px solid var(--accent);background:var(--surface-2);border-radius:0 12px 12px 0}
+.case .ai-note p{margin:0;font-size:.975rem}
+.ai-note strong{color:var(--text)}
 
-  .masthead-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.18em;
-    color: var(--ink-soft);
-    padding-bottom: var(--space-3);
-    border-bottom: 1px solid var(--rule);
-    margin-bottom: var(--space-3);
-  }
-  .masthead-top span:nth-child(2) { text-align: center; }
-  .masthead-top span:last-child { text-align: right; }
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem}
+.chips li{font-family:var(--mono);font-size:.8125rem;color:var(--text-2);background:var(--surface-2);border:1px solid var(--line);padding:.3rem .6rem;border-radius:8px}
 
-  .nameplate {
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: clamp(2.4rem, 6vw, 4.4rem);
-    font-variation-settings: "opsz" 144;
-    line-height: 1;
-    letter-spacing: -0.025em;
-    text-align: center;
-    color: var(--ink);
-  }
-  .nameplate em {
-    font-style: italic;
-    font-variation-settings: "opsz" 144, "wght" 400;
-    color: var(--amber-deep);
-  }
+.case-foot{display:flex;flex-wrap:wrap;gap:.75rem 2.5rem;margin-top:2.25rem;padding-top:1.5rem;border-top:1px solid var(--line);font-size:.95rem}
+.case .case-foot p{margin:0;color:var(--muted)}
 
-  .masthead-sub {
-    text-align: center;
-    margin-top: var(--space-3);
-    font-family: var(--font-display);
-    font-style: italic;
-    font-variation-settings: "opsz" 14, "wght" 400;
-    font-size: 1.05rem;
-    color: var(--ink-2);
-    letter-spacing: 0.02em;
-  }
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.75rem;display:flex;flex-direction:column}
+.card h3{font-size:1.3rem;font-weight:680}
+.card .meta{color:var(--muted);font-size:.9rem;margin:.35rem 0 1rem}
+.card p{color:var(--text-2)}
+.card .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-weight:600;font-size:.95rem}
+.card .links a{display:inline-block;padding:.35rem 0}
 
-  /* ─────────────── NAV TABS ─────────────── */
-  .tabs {
-    max-width: var(--max-w);
-    margin: 0 auto;
-    padding: var(--space-3) var(--space-4) 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0;
-    border-bottom: 1px solid var(--rule);
-    position: sticky;
-    top: 0;
-    background: var(--paper);
-    z-index: 100;
-    box-shadow: 0 1px 0 var(--rule), 0 8px 16px -8px rgba(26, 34, 56, 0.08);
-  }
-  .tab {
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: var(--space-3) var(--space-4);
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-variation-settings: "opsz" 14;
-    font-size: 0.95rem;
-    color: var(--ink-soft);
-    letter-spacing: 0.01em;
-    border-bottom: 3px solid transparent;
-    transition: color .18s, border-color .18s;
-    position: relative;
-    margin-bottom: -1px;
-  }
-  .tab .tab-num {
-    font-family: var(--font-mono);
-    font-size: 9px;
-    color: var(--amber);
-    margin-right: 6px;
-    letter-spacing: 0.1em;
-    vertical-align: top;
-    position: relative;
-    top: 2px;
-  }
-  .tab:hover { color: var(--ink); }
-  .tab[aria-selected="true"] {
-    color: var(--ink);
-    border-bottom-color: var(--amber);
-  }
-  .tab[aria-selected="true"] .tab-num { color: var(--amber-deep); }
+/* now */
+.now{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.now li{display:flex;gap:.9rem;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.15rem 1.25rem;color:var(--text-2)}
+.now .dot{flex:none;width:10px;height:10px;border-radius:50%;margin-top:.55em;border:2px solid var(--accent)}
+.now strong{color:var(--text);font-weight:620}
 
-  /* ─────────────── PANELS ─────────────── */
-  main {
-    max-width: var(--max-w);
-    margin: 0 auto;
-    padding: var(--space-5) var(--space-4) var(--space-7);
-  }
+/* timeline */
+.timeline{list-style:none;border-left:1px solid var(--line);margin-left:.35rem}
+.timeline li{position:relative;padding:0 0 2.1rem 1.75rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-6px;top:.45rem;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.tl-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.15rem 1.5rem;align-items:baseline}
+.timeline h3{font-size:1.125rem;font-weight:650}
+.timeline .when{color:var(--muted);font-size:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.timeline .org{color:var(--text-2);margin:.15rem 0 .4rem;font-size:.975rem}
+.timeline p.d{color:var(--muted);margin:0;font-size:.95rem;max-width:70ch}
 
-  [role="tabpanel"] { display: none; animation: fadeIn .35s ease; }
-  [role="tabpanel"].active { display: block; }
+/* research */
+.pubs{list-style:none;display:grid;gap:1rem}
+.pub{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.6rem}
+.pub h3{font-size:1.1rem;font-weight:650;line-height:1.4}
+.pub .meta{color:var(--muted);font-size:.925rem;margin:.5rem 0 0}
+.pub p{color:var(--text-2);margin:.5rem 0 0;font-size:.975rem}
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;margin-top:1rem}
 
-  @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(8px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2.5rem;align-items:start}
+.contact .big{font-size:clamp(1.35rem,3vw,1.85rem);font-weight:650;letter-spacing:-.02em;line-height:1.3;max-width:24ch;margin:0}
+.contact dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.75rem 1.5rem}
+.contact dt{color:var(--muted);font-size:.9rem;padding-top:.1rem}
+.contact dd{margin:0;font-weight:550}
 
-  /* ─────────────── HERO (Profile tab) ─────────────── */
-  .hero {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: var(--space-6);
-    padding: var(--space-5) 0 var(--space-6);
-    border-bottom: 1px solid var(--rule);
-    align-items: start;
-  }
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.875rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem}
+footer p{margin:0}
 
-  .hero-kicker {
-    font-family: var(--font-mono);
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.25em;
-    color: var(--amber-deep);
-    margin-bottom: var(--space-3);
-  }
+/* motion — subtle, and only when the reader allows it */
+@media (prefers-reduced-motion: no-preference){
+  .hero .wrap > *{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero .wrap > *:nth-child(2){animation-delay:.05s}
+  .hero .wrap > *:nth-child(3){animation-delay:.1s}
+  .hero .wrap > *:nth-child(4){animation-delay:.15s}
+  .hero .wrap > *:nth-child(5){animation-delay:.2s}
+  .hero .wrap > *:nth-child(6){animation-delay:.25s}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .card,.pub{transition:border-color .2s ease}
+  .card:hover,.pub:hover{border-color:color-mix(in srgb, var(--accent) 45%, var(--line))}
+}
 
-  .hero h1 {
-    font-family: var(--font-display);
-    font-variation-settings: "opsz" 144, "wght" 700;
-    font-size: clamp(2rem, 4.2vw, 3.4rem);
-    line-height: 1.05;
-    letter-spacing: -0.018em;
-    color: var(--ink);
-    margin-bottom: var(--space-3);
-  }
-  .hero h1 em {
-    font-style: italic;
-    font-variation-settings: "opsz" 144, "wght" 400;
-    color: var(--amber-deep);
-  }
+/* responsive */
+@media (max-width: 860px){
+  .case-grid,.principles,.cards,.now,.two-col,.contact{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width: 640px){
+  body{font-size:1rem}
+  .wrap{padding:0 1.125rem}
+  .site-header{position:static}
+  .site-header .wrap{padding-top:.25rem;padding-bottom:.25rem}
+  .nav ul{gap:0 1rem}
+  .nav a{font-size:.9rem}
+  .hero{padding:3rem 0 3rem}
+  .section{padding:3.5rem 0}
+  .proof{grid-template-columns:minmax(0,1fr)}
+  .proof li{padding:1.1rem 1.25rem}
+  .btn{flex:1 1 auto}
+  .contact dl{grid-template-columns:minmax(0,1fr);gap:.1rem}
+  .contact dd{margin-bottom:.8rem}
+}
+@media (max-width: 360px){
+  .stats{grid-template-columns:minmax(0,1fr)}
+}
 
-  .hero-lede {
-    font-family: var(--font-display);
-    font-style: italic;
-    font-variation-settings: "opsz" 14, "wght" 400;
-    font-size: 1.2rem;
-    line-height: 1.55;
-    color: var(--ink-2);
-    margin-bottom: var(--space-4);
-    max-width: 38ch;
-  }
-
-  .hero-body {
-    font-family: var(--font-body);
-    font-size: 1rem;
-    line-height: 1.7;
-    color: var(--ink-2);
-    margin-bottom: var(--space-4);
-  }
-  .hero-body p + p { margin-top: var(--space-3); }
-  .hero-body strong { color: var(--ink); font-weight: 600; }
-  .hero-body .dropcap::first-letter {
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: 4.4em;
-    line-height: 0.85;
-    float: left;
-    margin: 0.08em 0.08em -0.05em 0;
-    color: var(--amber-deep);
-    font-variation-settings: "opsz" 144;
-  }
-
-  .hero-cta {
-    display: flex;
-    gap: var(--space-3);
-    flex-wrap: wrap;
-    margin-top: var(--space-4);
-  }
-  .btn {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.16em;
-    padding: var(--space-3) var(--space-4);
-    border: 1px solid var(--ink);
-    color: var(--ink);
-    background: transparent;
-    transition: background .18s, color .18s;
-    cursor: pointer;
-    border-radius: 0;
-  }
-  .btn:hover { background: var(--ink); color: var(--paper); border-bottom-color: var(--ink); }
-  .btn.primary { background: var(--ink); color: var(--paper); }
-  .btn.primary:hover { background: var(--amber-deep); border-color: var(--amber-deep); }
-
-  /* Hero sidebar — "stat card" */
-  .hero-card {
-    background: var(--paper-2);
-    border: 1px solid var(--rule);
-    padding: var(--space-4);
-    position: relative;
-  }
-  .hero-card::before {
-    content: '';
-    position: absolute;
-    top: -1px; left: -1px; right: -1px;
-    height: 4px;
-    background: var(--amber);
-  }
-  .hero-card h3 {
-    font-family: var(--font-mono);
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.22em;
-    color: var(--amber-deep);
-    margin-bottom: var(--space-4);
-    padding-bottom: var(--space-2);
-    border-bottom: 1px solid var(--rule);
-  }
-  .stat-row {
-    padding: var(--space-3) 0;
-    border-bottom: 1px solid var(--rule);
-  }
-  .stat-row:last-child { border-bottom: none; padding-bottom: 0; }
-  .stat-row:first-of-type { padding-top: 0; }
-  .stat-label {
-    font-family: var(--font-mono);
-    font-size: 9px;
-    text-transform: uppercase;
-    letter-spacing: 0.18em;
-    color: var(--ink-soft);
-    margin-bottom: 4px;
-  }
-  .stat-value {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-variation-settings: "opsz" 14;
-    font-size: 1rem;
-    color: var(--ink);
-    line-height: 1.3;
-  }
-  .stat-value a { color: var(--amber-deep); font-weight: 500; }
-  .stat-value small {
-    display: block;
-    font-family: var(--font-body);
-    font-weight: 400;
-    font-size: 0.78rem;
-    color: var(--ink-soft);
-    margin-top: 2px;
-  }
-  .pulse-dot {
-    display: inline-block;
-    width: 7px; height: 7px;
-    background: var(--amber);
-    border-radius: 50%;
-    margin-right: 6px;
-    box-shadow: 0 0 0 3px var(--amber-glow);
-    animation: pulse 2.4s infinite ease-in-out;
-  }
-  @keyframes pulse {
-    0%, 100% { box-shadow: 0 0 0 3px var(--amber-glow); }
-    50% { box-shadow: 0 0 0 6px rgba(184, 118, 31, 0.04); }
-  }
-
-  /* ─────────────── PULLQUOTE ─────────────── */
-  .pullquote {
-    margin: var(--space-6) 0;
-    padding: var(--space-4) 0;
-    border-top: 3px double var(--ink);
-    border-bottom: 1px solid var(--rule);
-    text-align: center;
-  }
-  .pullquote blockquote {
-    font-family: var(--font-display);
-    font-style: italic;
-    font-variation-settings: "opsz" 144, "wght" 400;
-    font-size: clamp(1.4rem, 2.8vw, 2.1rem);
-    line-height: 1.35;
-    color: var(--ink);
-    max-width: 50ch;
-    margin: 0 auto var(--space-3);
-  }
-  .pullquote blockquote::before { content: '"'; color: var(--amber); }
-  .pullquote blockquote::after { content: '"'; color: var(--amber); }
-  .pullquote cite {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.2em;
-    color: var(--ink-soft);
-    font-style: normal;
-  }
-
-  /* ─────────────── SECTIONS — generic ─────────────── */
-  .section-head {
-    display: flex;
-    align-items: baseline;
-    gap: var(--space-4);
-    margin-bottom: var(--space-5);
-    padding-bottom: var(--space-3);
-    border-bottom: 1px solid var(--rule);
-  }
-  .section-num {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 0.2em;
-    color: var(--amber-deep);
-    text-transform: uppercase;
-  }
-  .section-head h2 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-variation-settings: "opsz" 144;
-    font-size: clamp(1.8rem, 3.2vw, 2.4rem);
-    color: var(--ink);
-    letter-spacing: -0.018em;
-    line-height: 1.1;
-  }
-  .section-head h2 em {
-    font-style: italic;
-    font-variation-settings: "opsz" 144, "wght" 400;
-    color: var(--amber-deep);
-  }
-
-  /* ─────────────── WORK / EXPERIENCE ─────────────── */
-  .work-grid {
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    gap: var(--space-5);
-    margin-bottom: var(--space-5);
-    padding-bottom: var(--space-5);
-    border-bottom: 1px solid var(--rule);
-  }
-  .work-grid:last-of-type { border-bottom: none; }
-
-  .work-meta { padding-top: 4px; }
-  .work-dates {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 0.14em;
-    color: var(--amber-deep);
-    text-transform: uppercase;
-    margin-bottom: var(--space-2);
-  }
-  .work-status {
-    display: inline-block;
-    font-family: var(--font-mono);
-    font-size: 9px;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    padding: 3px 8px;
-    background: var(--ink);
-    color: var(--paper);
-    margin-top: var(--space-2);
-  }
-
-  .work-body h3 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-variation-settings: "opsz" 14;
-    font-size: 1.4rem;
-    color: var(--ink);
-    margin-bottom: 4px;
-    letter-spacing: -0.01em;
-    line-height: 1.2;
-  }
-  .work-employer {
-    font-family: var(--font-display);
-    font-style: italic;
-    font-variation-settings: "opsz" 14, "wght" 400;
-    color: var(--ink-soft);
-    font-size: 0.95rem;
-    margin-bottom: var(--space-3);
-  }
-  .work-summary {
-    color: var(--ink-2);
-    margin-bottom: var(--space-3);
-  }
-  .work-summary strong { color: var(--ink); font-weight: 600; }
-  .work-summary code, .work-body code {
-    font-family: var(--font-mono);
-    font-size: 0.85em;
-    background: var(--paper-2);
-    padding: 1px 6px;
-    border: 1px solid var(--rule);
-    color: var(--amber-deep);
-  }
-
-  .work-bullets {
-    list-style: none;
-    padding: 0;
-  }
-  .work-bullets li {
-    padding-left: var(--space-3);
-    position: relative;
-    margin-bottom: var(--space-2);
-    color: var(--ink-2);
-    line-height: 1.6;
-    font-size: 0.95rem;
-  }
-  .work-bullets li::before {
-    content: '·';
-    position: absolute;
-    left: 4px;
-    top: -7px;
-    color: var(--amber);
-    font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 1.5em;
-  }
-
-  /* Tags */
-  .tags {
-    display: flex;
-    gap: 6px;
-    flex-wrap: wrap;
-    margin-top: var(--space-3);
-  }
-  .tag {
-    font-family: var(--font-mono);
-    font-size: 10px;
-    letter-spacing: 0.06em;
-    padding: 3px 8px;
-    background: var(--paper-2);
-    color: var(--ink-2);
-    border: 1px solid var(--rule);
-  }
-
-  /* ─────────────── CAPABILITIES (Skills) ─────────────── */
-  .cap-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: var(--space-4);
-  }
-  .cap-card {
-    background: var(--paper-2);
-    border: 1px solid var(--rule);
-    padding: var(--space-4);
-    position: relative;
-    transition: transform .25s, border-color .25s;
-  }
-  .cap-card:hover {
-    transform: translateY(-2px);
-    border-color: var(--amber);
-  }
-  .cap-card h4 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-variation-settings: "opsz" 14;
-    font-size: 1.05rem;
-    color: var(--ink);
-    margin-bottom: var(--space-2);
-    padding-bottom: var(--space-2);
-    border-bottom: 1px solid var(--rule);
-    display: flex;
-    align-items: baseline;
-    gap: var(--space-2);
-  }
-  .cap-card h4 .cap-num {
-    font-family: var(--font-mono);
-    font-size: 10px;
-    color: var(--amber-deep);
-    letter-spacing: 0.1em;
-  }
-  .cap-card p {
-    font-size: 0.9rem;
-    color: var(--ink-2);
-    line-height: 1.6;
-  }
-
-  /* ─────────────── RESEARCH ─────────────── */
-  .research-card {
-    background: var(--paper-2);
-    border-left: 4px solid var(--amber);
-    padding: var(--space-4) var(--space-5);
-    margin-bottom: var(--space-5);
-  }
-  .research-meta {
-    font-family: var(--font-mono);
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.22em;
-    color: var(--amber-deep);
-    margin-bottom: var(--space-3);
-  }
-  .research-card h3 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-variation-settings: "opsz" 144;
-    font-size: clamp(1.4rem, 2.5vw, 1.9rem);
-    color: var(--ink);
-    line-height: 1.15;
-    margin-bottom: var(--space-3);
-    letter-spacing: -0.012em;
-  }
-  .research-card h3 em {
-    font-style: italic;
-    font-variation-settings: "opsz" 144, "wght" 400;
-  }
-  .research-authors {
-    font-family: var(--font-display);
-    font-style: italic;
-    color: var(--ink-2);
-    margin-bottom: var(--space-3);
-  }
-  .research-citation {
-    font-family: var(--font-mono);
-    font-size: 0.85rem;
-    color: var(--ink-soft);
-    padding: var(--space-3);
-    background: var(--paper);
-    border: 1px dashed var(--rule);
-    margin-top: var(--space-3);
-  }
-  .abstract {
-    color: var(--ink-2);
-    line-height: 1.7;
-    margin-bottom: var(--space-3);
-  }
-
-  .indexing {
-    margin-top: var(--space-5);
-  }
-  .indexing-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: var(--space-3);
-    margin-top: var(--space-3);
-  }
-  .idx-item {
-    padding: var(--space-3);
-    background: var(--paper-2);
-    border: 1px solid var(--rule);
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
-  .idx-name {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-variation-settings: "opsz" 14;
-    font-size: 0.95rem;
-    color: var(--ink);
-  }
-  .idx-status {
-    font-family: var(--font-mono);
-    font-size: 9px;
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    padding: 2px 6px;
-    align-self: flex-start;
-  }
-  .idx-status.live  { background: #2d5a3d; color: var(--paper); }
-  .idx-status.pending { background: var(--amber); color: var(--paper); }
-  .idx-status.profile { background: var(--ink-soft); color: var(--paper); }
-  .idx-status.dependent { background: var(--paper); color: var(--ink-soft); border: 1px solid var(--rule); }
-
-  /* ─────────────── CV PANEL ─────────────── */
-  .cv-page {
-    background: white;
-    border: 1px solid var(--rule);
-    padding: var(--space-6);
-    box-shadow:
-      2px 2px 0 var(--paper-3),
-      4px 4px 0 var(--rule);
-    max-width: 820px;
-    margin: 0 auto var(--space-5);
-  }
-  .cv-page h2 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-variation-settings: "opsz" 144;
-    font-size: 2.2rem;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-    margin-bottom: 4px;
-  }
-  .cv-page .cv-sub {
-    font-family: var(--font-display);
-    font-style: italic;
-    color: var(--ink-2);
-    margin-bottom: var(--space-2);
-  }
-  .cv-page .cv-contact {
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    color: var(--ink-soft);
-    padding-bottom: var(--space-3);
-    border-bottom: 2px solid var(--ink);
-    margin-bottom: var(--space-4);
-  }
-  .cv-section { margin-bottom: var(--space-4); }
-  .cv-section h3 {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--amber-deep);
-    padding-bottom: 4px;
-    border-bottom: 1px solid var(--rule);
-    margin-bottom: var(--space-3);
-  }
-  .cv-role {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: var(--space-2);
-    align-items: baseline;
-    margin-bottom: 4px;
-  }
-  .cv-role .r-title {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-variation-settings: "opsz" 14;
-    color: var(--ink);
-  }
-  .cv-role .r-date {
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    color: var(--ink-soft);
-  }
-  .cv-role + .cv-employer {
-    font-family: var(--font-display);
-    font-style: italic;
-    color: var(--ink-2);
-    margin-bottom: var(--space-2);
-    font-size: 0.95rem;
-  }
-  .cv-bullets {
-    list-style: none;
-    margin-bottom: var(--space-4);
-  }
-  .cv-bullets li {
-    padding-left: var(--space-3);
-    position: relative;
-    margin-bottom: 6px;
-    color: var(--ink-2);
-    font-size: 0.92rem;
-    line-height: 1.55;
-  }
-  .cv-bullets li::before {
-    content: '·';
-    position: absolute;
-    left: 4px;
-    color: var(--amber);
-    font-weight: bold;
-    font-size: 1.5em;
-    top: -7px;
-  }
-  .cv-actions {
-    display: flex;
-    gap: var(--space-3);
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-
-  /* ─────────────── CONTACT ─────────────── */
-  .contact-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: var(--space-4);
-    margin-top: var(--space-4);
-  }
-  .contact-card {
-    padding: var(--space-4);
-    background: var(--paper-2);
-    border: 1px solid var(--rule);
-    text-align: center;
-    transition: border-color .2s, transform .2s;
-  }
-  .contact-card:hover {
-    border-color: var(--amber);
-    transform: translateY(-2px);
-  }
-  .contact-card .c-label {
-    font-family: var(--font-mono);
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.22em;
-    color: var(--ink-soft);
-    margin-bottom: var(--space-2);
-  }
-  .contact-card .c-val {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-variation-settings: "opsz" 14;
-    color: var(--ink);
-    font-size: 1.05rem;
-  }
-  .contact-card a { color: var(--ink); border-bottom-color: var(--amber); }
-  .contact-card a:hover { color: var(--amber-deep); }
-
-  /* ─────────────── COLOPHON / FOOTER ─────────────── */
-  footer {
-    max-width: var(--max-w);
-    margin: 0 auto;
-    padding: var(--space-5) var(--space-4) var(--space-4);
-    border-top: 3px double var(--ink);
-    text-align: center;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--ink-soft);
-  }
-  footer .colophon {
-    font-family: var(--font-display);
-    font-style: italic;
-    text-transform: none;
-    letter-spacing: 0;
-    margin-top: var(--space-3);
-    font-size: 0.85rem;
-    color: var(--ink-soft);
-  }
-
-  /* ─────────────── RESPONSIVE ─────────────── */
-  @media (max-width: 820px) {
-    .hero { grid-template-columns: 1fr; gap: var(--space-5); }
-    .work-grid { grid-template-columns: 1fr; gap: var(--space-3); }
-    .work-meta { border-left: 3px solid var(--amber); padding-left: var(--space-3); }
-    .masthead-top { font-size: 9px; gap: var(--space-2); }
-    .tabs { padding: var(--space-2) var(--space-3) 0; overflow-x: auto; flex-wrap: nowrap; }
-    .tab { white-space: nowrap; padding: var(--space-3) var(--space-3); font-size: 0.88rem; }
-    .cv-page { padding: var(--space-4); }
-  }
-
-  @media (max-width: 480px) {
-    body { font-size: 16px; }
-    .nameplate { font-size: 2rem; }
-    .hero-cta { flex-direction: column; }
-    .btn { width: 100%; text-align: center; }
-  }
-
-  /* Print — for cmd+P on CV tab */
-  @media print {
-    body { background: white; color: black; }
-    .tabs, .masthead-top, .hero-card, footer, .cv-actions { display: none !important; }
-    [role="tabpanel"]:not(#panel-cv) { display: none !important; }
-    .cv-page { box-shadow: none; border: none; padding: 0; }
-  }
-
-  /* Reduced motion */
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      animation-duration: 0.01ms !important;
-      transition-duration: 0.01ms !important;
-    }
-    .pulse-dot { animation: none; }
-    html { scroll-behavior: auto; }
-  }
+/* print */
+@media print{
+  :root{--bg:#fff;--surface:#fff;--surface-2:#fff;--text:#000;--text-2:#111;--muted:#333;--line:#bbb;--accent:#000;--accent-soft:#fff}
+  body{font-size:10.5pt;line-height:1.45}
+  .site-header,.skip,.actions{display:none}
+  .hero{padding:0 0 1rem}
+  .section{padding:1.25rem 0}
+  .case,.card,.pub,.principle,.now li,.stat{break-inside:avoid;border-color:#bbb}
+  .hero .wrap > *{animation:none !important}
+  a{color:#000;text-decoration:none}
+  a[href^="http"]::after,a[href^="mailto"]::after{content:" (" attr(href) ")";font-size:.85em;color:#333;word-break:break-all}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     MASTHEAD
-     ═══════════════════════════════════════════════════════════════════ -->
-<header class="masthead">
-  <div class="masthead-top">
-    <span>Vol. VIII · No. 1</span>
-    <span>Personal Record</span>
-    <span>Bangkok · Thailand</span>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Harvee Agravante</a>
+    <nav class="nav" aria-label="Sections">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </div>
-  <h1 class="nameplate">Harvee <em>T.</em> Agravante</h1>
-  <p class="masthead-sub">Technical Service Manager &middot; Full-Stack Engineer &middot; Published Researcher</p>
 </header>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     TAB NAVIGATION
-     ═══════════════════════════════════════════════════════════════════ -->
-<nav class="tabs" role="tablist" aria-label="Portfolio sections">
-  <button class="tab" role="tab" aria-selected="true"  aria-controls="panel-profile"  id="tab-profile"><span class="tab-num">01</span>Profile</button>
-  <button class="tab" role="tab" aria-selected="false" aria-controls="panel-work"     id="tab-work"><span class="tab-num">02</span>Work</button>
-  <button class="tab" role="tab" aria-selected="false" aria-controls="panel-capabilities" id="tab-capabilities"><span class="tab-num">03</span>Capabilities</button>
-  <button class="tab" role="tab" aria-selected="false" aria-controls="panel-research" id="tab-research"><span class="tab-num">04</span>Research</button>
-  <button class="tab" role="tab" aria-selected="false" aria-controls="panel-cv"       id="tab-cv"><span class="tab-num">05</span>CV</button>
-  <button class="tab" role="tab" aria-selected="false" aria-controls="panel-contact"  id="tab-contact"><span class="tab-num">06</span>Contact</button>
-</nav>
+<main id="main">
 
-<main>
-
-  <!-- ═════════════ 01 · PROFILE ═════════════ -->
-  <section role="tabpanel" id="panel-profile" aria-labelledby="tab-profile" class="active">
-
-    <div class="hero">
-      <div>
-        <p class="hero-kicker">Currently &middot; April 2026 — Present</p>
-        <h1>Sole architect of a <em>production ERP</em> across three K&ndash;12 campuses.</h1>
-        <p class="hero-lede">Systems manager and full-stack engineer with eight years inside Thai international schools.</p>
-
-        <div class="hero-body">
-          <p class="dropcap">I run the production ERP at Oneness Bilingual School &mdash; <code>erp.oneness.ac.th</code> &mdash; alone, across three campuses, eighteen roles, one hundred fifty-seven database models. Stack: Next.js, TypeScript, Prisma, PostgreSQL, Redis, BullMQ, Socket.io. The VPS, the deployment, the security, the disaster-recovery procedure: all mine.</p>
-          <p>Before this, I stood up the Aruba Central campus network and the staff/student ID system at Beaconhouse Yamsaard Ladprao, deployed Eskooly Pro for two other schools concurrently, and contracted IT for Junior Achievement Thailand. I write the runbook because I&rsquo;m the one paged at two in the morning.</p>
-          <p>Eight years before that, I taught Biology, Chemistry, Geology, and Astronomy in English across schools in Thailand and the Philippines &mdash; work that produced a peer-reviewed publication on the Spiral Progression Approach in <em>Psychology and Education: A Multidisciplinary Journal</em> (PEMJ, Vol.&nbsp;54[4], 2026).</p>
-        </div>
-
-        <div class="hero-cta">
-          <button class="btn primary" onclick="switchTab('cv')">Read the CV &rarr;</button>
-          <button class="btn" onclick="switchTab('work')">See the work</button>
-          <a class="btn" href="https://youtu.be/I-XD-yMaFyY" target="_blank" rel="noopener">Watch ERP walkthrough</a>
-        </div>
-      </div>
-
-      <aside class="hero-card" aria-label="Current role at a glance">
-        <h3>Current Engagement</h3>
-
-        <div class="stat-row">
-          <div class="stat-label">Role</div>
-          <div class="stat-value">IT Systems Manager &amp; Full-Stack Engineer</div>
-        </div>
-        <div class="stat-row">
-          <div class="stat-label">Organisation</div>
-          <div class="stat-value">Oneness Bilingual School<small>3 campuses &middot; Bangkok metropolitan</small></div>
-        </div>
-        <div class="stat-row">
-          <div class="stat-label">Production System</div>
-          <div class="stat-value"><a href="https://erp.oneness.ac.th" target="_blank" rel="noopener">erp.oneness.ac.th</a><small><span class="pulse-dot"></span>Live &middot; 18 roles &middot; 157 models</small></div>
-        </div>
-        <div class="stat-row">
-          <div class="stat-label">Stack</div>
-          <div class="stat-value" style="font-size: 0.85rem;">Next.js 15 &middot; TypeScript &middot; Prisma &middot; Postgres &middot; Redis &middot; BullMQ &middot; Socket.io</div>
-        </div>
-        <div class="stat-row">
-          <div class="stat-label">Open to</div>
-          <div class="stat-value">Technical Service Manager roles<small>Bangkok &middot; remote &middot; hybrid</small></div>
-        </div>
-      </aside>
+<section class="hero" id="top" aria-labelledby="name">
+  <div class="wrap">
+    <p class="eyebrow">Sole developer of TARA · Bangkok</p>
+    <h1 id="name">Harvee Agravante</h1>
+    <p class="lede">I design, build and run the school information system that three campuses use every day — alone, from an empty repository, with every release gated by automated tests.</p>
+    <p class="open-to">Open to Deployment Strategist, Solutions Engineer and full-stack engineering roles in Bangkok, on site or hybrid.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="Harvee_Agravante_CV.pdf" type="application/pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        Download CV<span class="sr-only"> (PDF)</span>
+      </a>
+      <a class="btn btn-ghost" href="mailto:kimril@pm.me">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Get in touch
+      </a>
     </div>
+    <ul class="proof" aria-label="At a glance">
+      <li><span class="num">473</span><span class="lbl">user accounts on TARA across 3 campuses</span></li>
+      <li><span class="num">16,883</span><span class="lbl">automated tests that must pass before every release</span></li>
+      <li><span class="num">781</span><span class="lbl">merged pull requests, built alone since February 2026</span></li>
+    </ul>
+  </div>
+</section>
 
-    <div class="pullquote">
-      <blockquote>I write the runbook because I&rsquo;m the one paged at two in the morning.</blockquote>
-      <cite>&mdash; Field principle</cite>
-    </div>
-
-  </section>
-
-  <!-- ═════════════ 02 · WORK ═════════════ -->
-  <section role="tabpanel" id="panel-work" aria-labelledby="tab-work">
-
+<section class="section" id="work" aria-labelledby="work-h">
+  <div class="wrap">
     <div class="section-head">
-      <span class="section-num">§ 02</span>
-      <h2>Professional <em>Experience</em></h2>
+      <span class="kicker">Selected work</span>
+      <h2 id="work-h">TARA — a school information system</h2>
+      <p>Built for Oneness Bilingual School, where I am IT Officer and the sole developer.</p>
     </div>
 
-    <!-- Oneness -->
-    <article class="work-grid">
-      <div class="work-meta">
-        <div class="work-dates">Apr 2026 &mdash; Present</div>
-        <span class="work-status">Current Role</span>
+    <article class="case" aria-labelledby="tara-h">
+      <div class="case-top">
+        <div>
+          <h3 id="tara-h">TARA</h3>
+          <p class="role">Sole developer · first commit 18 February 2026 · in production</p>
+        </div>
+        <span class="tag">Live · erp.oneness.ac.th</span>
       </div>
-      <div class="work-body">
-        <h3>IT Systems Manager &amp; Full-Stack Engineer</h3>
-        <p class="work-employer">Oneness Bilingual School &middot; Bangkok</p>
-        <p class="work-summary">Sole administrator of the Oneness ERP &mdash; a multi-campus K&ndash;12 platform across <strong>NTB-01 Nonthaburi</strong>, <strong>NKP-01 Nakhon Pathom</strong>, <strong>PTM-01 Pathumthani</strong>, plus head office. <strong>18 roles, 157 Prisma models.</strong> Live at <a href="https://erp.oneness.ac.th" target="_blank" rel="noopener">erp.oneness.ac.th</a>.</p>
-        <ul class="work-bullets">
-          <li>Built the agent layer that keeps role data clean &mdash; five TypeScript modules under <code>src/lib/agents/</code> plus a one-shot migration that renamed the legacy <code>"planning"</code> role to <code>head_of_academics</code> across the live database without downtime.</li>
-          <li>Ran a security audit via a self-written <code>erp-audit.mjs</code> script &mdash; twelve checks covering CORS, rate limiting, JWT verification, Zod validation, raw-SQL injection risk, Prisma index coverage, <code>.env</code> hygiene, structured logging. Closed three critical gaps before they reached parents.</li>
-          <li>Integrated ZKBio Zlink facial attendance across three campuses. Traced a "no late flags" failure to three compounding causes &mdash; Check-In Period After Work set to 0 minutes, Calculate engine never run, gate device provisioned as Access Device instead of Time Attendance terminal.</li>
-          <li>Designed the OBS <strong>Computer Science scope-and-sequence</strong> &mdash; Primary 1 to Primary 6 course outlines, syllabi, and lesson plans, plus the <strong>Early Years unplugged coding</strong> programme (K2&ndash;K3, mapped to Code.org CS Fundamentals Course 1, 18 print-ready worksheets).</li>
-          <li>Wrote the <strong>60-page Oneness ERP Staff Handbook v2.1</strong> &mdash; role workflows, security posture, VPS runbook, disaster-recovery procedure. Single SOP across all three campuses.</li>
-          <li>Owned the deployment pipeline on a self-managed VPS: PM2 supervision, Cloudflare for TLS and edge caching, MinIO object storage, Redis for sessions and BullMQ, cron-driven Postgres backups with offsite copies.</li>
-          <li>Built a parent-contact registration pipeline for facial-scan attendance notifications &mdash; Google Apps Script generates the form programmatically with Thai mobile-number and student-number validation; <code>onFormSubmit</code> handler queued to hit the ERP invite endpoint.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Next.js 15</span><span class="tag">TypeScript</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">BullMQ</span><span class="tag">Socket.io</span><span class="tag">AES-256-GCM</span><span class="tag">Argon2id</span><span class="tag">VPS</span><span class="tag">PM2</span><span class="tag">Cloudflare</span>
+
+      <div class="case-grid">
+        <div>
+          <h4>The problem</h4>
+          <p>One school, three campuses — Nonthaburi, Nakhon Pathom and Pathumthani. Staff, teachers, parents and students needed a single system, in English, Thai and Chinese, that keeps personal data safe under Thailand's PDPA.</p>
+        </div>
+        <div>
+          <h4>What I built</h4>
+          <ul class="list">
+            <li>The whole system, from an empty repository: web app, API, database, and the self-managed Linux server it runs on.</li>
+            <li>Integrations: HumanSoft time-clock import with targeted digests to heads of department, principals and HR; Microsoft 365 email; browser push; self-hosted video calls (LiveKit).</li>
+            <li>A change path for school leaders — request, scope, pilot, production — typically within days.</li>
+          </ul>
         </div>
       </div>
-    </article>
 
-    <!-- Beaconhouse -->
-    <article class="work-grid">
-      <div class="work-meta">
-        <div class="work-dates">Feb 2025 &mdash; Mar 2026</div>
-      </div>
-      <div class="work-body">
-        <h3>Information Coordinator (IT)</h3>
-        <p class="work-employer">Beaconhouse Yamsaard School &middot; Ladprao, Bangkok</p>
-        <ul class="work-bullets">
-          <li>Stood up the campus network on <strong>Aruba Central</strong> &mdash; cloud-managed switches and access points (Aruba AP-725), VLAN split between staff and student traffic, bandwidth caps and content filtering per profile. Owned requirements, vendor negotiation, configuration, commissioning, handover.</li>
-          <li>Designed and rolled out the unified <strong>employee + student ID system</strong> across the campus.</li>
-          <li>Secured <strong>Google Workspace for Education</strong> and <strong>Microsoft 365 A1</strong> for the school &mdash; both free at the education tier, replacing paid licensing.</li>
-          <li>Administered user accounts and edtech platforms; ran hands-on integration training for teaching staff (Workspace, Classroom, OneDrive, MS Teams).</li>
-          <li>Saturday coding sessions for students using Roblox Education and Code.org curricula.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Aruba Central</span><span class="tag">VLAN</span><span class="tag">Google Workspace</span><span class="tag">Microsoft 365 A1</span><span class="tag">ID Systems</span>
+      <h4 class="spaced">Results</h4>
+      <ul class="stats">
+        <li class="stat"><b>4,135</b><span>commits</span></li>
+        <li class="stat"><b>781</b><span>merged pull requests</span></li>
+        <li class="stat"><b>16,883</b><span>automated tests</span></li>
+        <li class="stat"><b>105</b><span>API modules</span></li>
+        <li class="stat"><b>332</b><span>database models</span></li>
+        <li class="stat"><b>249</b><span>web pages</span></li>
+      </ul>
+      <p class="note">Counted 15 December 2026, when the live system held 473 user accounts across 3 campuses.</p>
+
+      <h4 class="spaced">How I work</h4>
+      <div class="principles">
+        <div class="principle">
+          <h5>Verify</h5>
+          <p>Mutation testing proves the access guards actually block. Every database change is rehearsed on a copy of live data, with an undo script, before it ships.</p>
+        </div>
+        <div class="principle">
+          <h5>Test</h5>
+          <p>16,883 automated tests must pass before every release. CI runs type checks, secret scanning and dependency audits.</p>
+        </div>
+        <div class="principle">
+          <h5>Protect privacy</h5>
+          <p>Personal data is encrypted at rest. Campus scope is applied in every query. A tamper-evident audit trail records who changed what — never the content.</p>
         </div>
       </div>
-    </article>
 
-    <!-- Concurrent / Freelance -->
-    <article class="work-grid">
-      <div class="work-meta">
-        <div class="work-dates">Feb 2025 &mdash; Mar 2026</div>
-        <span class="work-status" style="background: var(--amber-deep);">Concurrent</span>
+      <div class="ai-note">
+        <p><strong>On AI.</strong> I build daily with AI coding agents (Claude Code), up to two in parallel. Every change goes through tests, mutation checks and an independent review, and only I approve a release. TARA itself contains no LLM and sends no school data to any AI service — by design.</p>
       </div>
-      <div class="work-body">
-        <h3>IT &amp; Curriculum Contracts</h3>
-        <p class="work-employer">LittleGaia &middot; BIS &middot; Junior Achievement Thailand</p>
-        <ul class="work-bullets">
-          <li>Deployed and configured <strong>Eskooly Pro</strong> (school management SIS) for LittleGaia and BIS &mdash; tenant setup, user provisioning, academic structure modelling, staff training.</li>
-          <li>Part-time IT support for <strong>Junior Achievement Thailand</strong> alongside the Beaconhouse role.</li>
-          <li>Designed and translated the <strong>Quirky curriculum</strong> (English &harr; Thai) for partner schools.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Eskooly Pro</span><span class="tag">SIS</span><span class="tag">Curriculum Design</span><span class="tag">EN&harr;TH Translation</span>
-        </div>
+
+      <h4 class="spaced">Stack</h4>
+      <ul class="chips" aria-label="Technology stack">
+        <li>TypeScript</li><li>Next.js 15</li><li>React 19</li><li>Node.js / Express</li><li>Prisma</li><li>PostgreSQL 16</li><li>Redis + BullMQ</li><li>Socket.io</li><li>PWA</li><li>Linux VPS</li><li>PM2</li><li>Cloudflare</li><li>Docker</li>
+      </ul>
+
+      <div class="case-foot">
+        <p>Peer-reviewed: <a href="https://doi.org/10.70838/pemj.640804" rel="noopener noreferrer">Development and evaluation of TARA</a> (PEMJ, 2026)</p>
+        <p><a href="https://erp.oneness.ac.th" rel="noopener noreferrer">erp.oneness.ac.th</a> — login page only</p>
       </div>
     </article>
+  </div>
+</section>
 
-    <!-- Sisaket -->
-    <article class="work-grid">
-      <div class="work-meta">
-        <div class="work-dates">May 2024 &mdash; Feb 2025</div>
-        <span class="work-status" style="background: var(--crimson);">Research Site</span>
-      </div>
-      <div class="work-body">
-        <h3>Multidisciplinary Science Educator</h3>
-        <p class="work-employer">Sisaket Wittayalai School &middot; Sisaket</p>
-        <p class="work-summary">Research site for the MAED thesis on the Spiral Progression Approach (later published in PEMJ, 2026). Biology, Chemistry, Geology, and Astronomy in English across multiple year groups. Integrated AI tooling (Magic School, task-specific custom GPTs) into delivery and assessment.</p>
-      </div>
-    </article>
-
-    <!-- Earlier roles condensed -->
-    <article class="work-grid">
-      <div class="work-meta">
-        <div class="work-dates">2017 &mdash; 2024</div>
-      </div>
-      <div class="work-body">
-        <h3>Earlier Educator Roles</h3>
-        <p class="work-employer">Darasamutr Sri Racha &middot; Mathayom Watmai Krongtong &middot; St. Michael&rsquo;s Academy &middot; Culipapa NHS (PH)</p>
-        <p class="work-summary">Seven years of secondary Biology, Chemistry, Geology, Astronomy, and English instruction across government and private schools in Thailand and the Philippines. Foundation for the multidisciplinary, English-medium pedagogy that became the basis of the PEMJ publication.</p>
-      </div>
-    </article>
-
-  </section>
-
-  <!-- ═════════════ 03 · CAPABILITIES ═════════════ -->
-  <section role="tabpanel" id="panel-capabilities" aria-labelledby="tab-cap">
-
+<section class="section" id="projects" aria-labelledby="projects-h">
+  <div class="wrap">
     <div class="section-head">
-      <span class="section-num">§ 03</span>
-      <h2>What I <em>Build &amp; Run</em></h2>
+      <span class="kicker">Other projects</span>
+      <h2 id="projects-h">Smaller tools, same discipline</h2>
     </div>
-
-    <div class="cap-grid">
-      <div class="cap-card">
-        <h4><span class="cap-num">i.</span> Networking</h4>
-        <p>Aruba Central (cloud-managed), VLAN segmentation, per-profile bandwidth caps, content filtering, AP and switch deployment.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">ii.</span> Service Delivery</h4>
-        <p>Multi-site IT operations, SLA accountability, vendor coordination, procurement, commissioning, handover documentation.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">iii.</span> Systems &amp; Infrastructure</h4>
-        <p>Self-managed VPS, PM2, Cloudflare, Redis, BullMQ workers, MinIO (S3-compatible), cron-driven backups, Docker.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">iv.</span> Identity &amp; Access</h4>
-        <p>Unified employee/student ID issuance, RBAC, JWT auth, TOTP 2FA, role-scoped access control.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">v.</span> Security</h4>
-        <p>AES-256-GCM field encryption on PII, Argon2id password hashing, append-only audit hash chains, CSP, threat modeling, DR procedures.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">vi.</span> Attendance Systems</h4>
-        <p>ZKBio Zlink (ZKTeco facial terminals), shift/timetable design, BEST-protocol device onboarding, calculate-engine flag reconciliation.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">vii.</span> SIS &amp; School Platforms</h4>
-        <p>Eskooly Pro deployment and admin, Google Workspace for Education, Microsoft 365 A1, ZKBio Zlink.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">viii.</span> Curriculum Design</h4>
-        <p>Computer Science scope-and-sequence (P1&ndash;P6), Early Years unplugged coding (Code.org CS Fundamentals), bilingual translation EN&harr;TH.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">ix.</span> Development Stack</h4>
-        <p>Next.js 15, TypeScript, React 19, Prisma, PostgreSQL, Redis, BullMQ, Socket.io, Tailwind, Express, Apps Script.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">x.</span> Documentation</h4>
-        <p>Production SOPs (60+ pages), role-based workflow guides, runbooks, disaster-recovery procedures, staff training programmes.</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">xi.</span> Languages</h4>
-        <p>English (C2), German (B1), Spanish (elementary), Thai (working comprehension).</p>
-      </div>
-      <div class="cap-card">
-        <h4><span class="cap-num">xii.</span> Credentials</h4>
-        <p>Licensed Professional Teacher (Philippines, PRC), Microsoft STEM Education Certified Educator, Code.org &middot; CodeHS &middot; Magic School AI Certified.</p>
-      </div>
+    <div class="cards">
+      <article class="card" aria-labelledby="waijai-h">
+        <h3 id="waijai-h">Waijai · Ingat</h3>
+        <p class="meta">Browser extension · published for Chrome and Firefox</p>
+        <p>Helps families avoid phone scams. It checks a web address before you trust it, warns about look-alike copies of official sites, and pauses before a remote-access app is downloaded. It sends and stores no data.</p>
+        <div class="links">
+          <a href="https://chromewebstore.google.com/detail/alndghpaejofbhgipihfclgbkajkkaan" rel="noopener noreferrer">Chrome Web Store<span class="sr-only"> — Waijai · Ingat</span></a>
+          <a href="https://addons.mozilla.org/en-US/firefox/addon/waijai-ingat-scam-link-check/" rel="noopener noreferrer">Firefox Add-ons<span class="sr-only"> — Waijai · Ingat</span></a>
+        </div>
+      </article>
+      <article class="card" aria-labelledby="takus-h">
+        <h3 id="takus-h">TAKUS</h3>
+        <p class="meta">Research integrity toolkit · beta</p>
+        <p>An offline-first toolkit, with no AI, for first-time researchers in the Philippines. It recomputes reported statistics, matches citations to references, and checks DOIs and retractions. Reviews stay on the reviewer's own drive.</p>
+      </article>
     </div>
+  </div>
+</section>
 
-  </section>
-
-  <!-- ═════════════ 04 · RESEARCH ═════════════ -->
-  <section role="tabpanel" id="panel-research" aria-labelledby="tab-research">
-
+<section class="section" id="now" aria-labelledby="now-h">
+  <div class="wrap">
     <div class="section-head">
-      <span class="section-num">§ 04</span>
-      <h2>Peer-Reviewed <em>Research</em></h2>
+      <span class="kicker">Now building</span>
+      <h2 id="now-h">In progress on TARA</h2>
+      <p>December 2026.</p>
     </div>
+    <ul class="now">
+      <li><span class="dot" aria-hidden="true"></span><span><strong>Installable mobile app</strong> — a PWA prepared for the iOS and Android stores.</span></li>
+      <li><span class="dot" aria-hidden="true"></span><span><strong>Encryption</strong> of the remaining personal fields.</span></li>
+      <li><span class="dot" aria-hidden="true"></span><span><strong>Policy acknowledgement</strong> — staff read and acknowledge school policies in the system.</span></li>
+      <li><span class="dot" aria-hidden="true"></span><span><strong>Photography booking</strong> rules.</span></li>
+    </ul>
+  </div>
+</section>
 
-    <article class="research-card">
-      <div class="research-meta">Psychology &amp; Education &middot; Vol. 54 (4) &middot; 2026 &middot; Peer-Reviewed</div>
-      <h3>Spiral Progression Approach in <em>English-Medium</em> Science Instruction</h3>
-      <p class="research-authors">Agravante, H. T. &amp; Labay, P. M.</p>
-      <p class="abstract">A study examining the implementation and outcomes of the Spiral Progression Approach in delivering English-medium science instruction at the secondary level. Research site: Sisaket Wittayalai School (2024&ndash;2025 academic year), covering Biology, Chemistry, Geology, and Astronomy across multiple year groups. Published in <em>Psychology and Education: A Multidisciplinary Journal</em>, an EBSCOhost-, CrossRef-, BASE-, and Index Copernicus-indexed journal.</p>
-      <p class="research-citation">Agravante, H. T., &amp; Labay, P. M. (2026). Spiral Progression Approach in English-Medium Science Instruction. <em>Psychology and Education: A Multidisciplinary Journal</em>, <em>54</em>(4).</p>
-    </article>
-
-    <div class="indexing">
-      <div class="section-head" style="margin-bottom: var(--space-3); border-bottom: none; padding-bottom: 0;">
-        <span class="section-num">§ 04.1</span>
-        <h2 style="font-size: 1.4rem;">Indexing &amp; <em>Discoverability</em></h2>
-      </div>
-      <div class="indexing-grid">
-        <div class="idx-item"><span class="idx-name">CrossRef / DOI</span><span class="idx-status live">Live</span></div>
-        <div class="idx-item"><span class="idx-name">EBSCOhost</span><span class="idx-status live">Live</span></div>
-        <div class="idx-item"><span class="idx-name">BASE</span><span class="idx-status live">Live</span></div>
-        <div class="idx-item"><span class="idx-name">Index Copernicus</span><span class="idx-status live">Live</span></div>
-        <div class="idx-item"><span class="idx-name">Google Scholar</span><span class="idx-status pending">Pending Crawl</span></div>
-        <div class="idx-item"><span class="idx-name">ORCID</span><span class="idx-status profile">Profile Created</span></div>
-        <div class="idx-item"><span class="idx-name">ResearchGate</span><span class="idx-status profile">Profile Created</span></div>
-        <div class="idx-item"><span class="idx-name">Scopus</span><span class="idx-status dependent">Journal Dependent</span></div>
-      </div>
-    </div>
-
-  </section>
-
-  <!-- ═════════════ 05 · CV ═════════════ -->
-  <section role="tabpanel" id="panel-cv" aria-labelledby="tab-cv">
-
+<section class="section" id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
     <div class="section-head">
-      <span class="section-num">§ 05</span>
-      <h2>Curriculum <em>Vit&aelig;</em></h2>
+      <span class="kicker">Experience</span>
+      <h2 id="exp-h">From the classroom to production</h2>
     </div>
+    <ol class="timeline">
+      <li>
+        <div class="tl-row"><h3>IT Officer &amp; sole developer</h3><span class="when">2026 – present</span></div>
+        <p class="org">Oneness Bilingual School</p>
+        <p class="d">Build and run TARA across three campuses.</p>
+      </li>
+      <li>
+        <div class="tl-row"><h3>IT Coordinator</h3><span class="when">2025 – 2026</span></div>
+        <p class="org">Beaconhouse Yamsaard School, Ladprao, Bangkok</p>
+        <p class="d">Campus network (Aruba Central), staff and student accounts, Google Workspace and Microsoft 365 A1, teacher training.</p>
+      </li>
+      <li>
+        <div class="tl-row"><h3>IT &amp; curriculum contracts</h3><span class="when">2025 – 2026</span></div>
+        <p class="org">LittleGaia · BIS · Junior Achievement Thailand</p>
+        <p class="d">School information system setup (Eskooly Pro); AI and robotics teaching.</p>
+      </li>
+      <li>
+        <div class="tl-row"><h3>Science &amp; English teacher</h3><span class="when">Jun 2017 – Feb 2025</span></div>
+        <p class="org">Thailand and the Philippines</p>
+        <p class="d">About seven and a half years in the classroom.</p>
+      </li>
+    </ol>
+  </div>
+</section>
 
-    <div class="cv-page">
-      <h2>HARVEE AGRAVANTE</h2>
-      <p class="cv-sub">Technical Service Manager &middot; IT Systems &amp; Infrastructure &middot; Bangkok, Thailand</p>
-      <p class="cv-contact">agp.rc.783@proton.me &middot; linkedin.com/in/kimharvee &middot; kimharvee.github.io &middot; github.com/kimharvee</p>
-
-      <div class="cv-section">
-        <h3>Profile</h3>
-        <p style="color: var(--ink-2); line-height: 1.65;">Systems manager and full-stack engineer, 8 years inside Thai international schools. I run the production ERP at Oneness Bilingual School &mdash; <code>erp.oneness.ac.th</code> &mdash; alone, across 3 campuses and 18 roles. Stood up Aruba Central and the staff/student ID system at Beaconhouse Yamsaard Ladprao, ran Eskooly Pro rollouts for two other schools concurrently, and contracted IT for Junior Achievement Thailand. Comfortable owning a stack from VPS up, working solo, and coordinating Thai vendors and leadership. I write the runbook because I&rsquo;m the one paged at 2 a.m.</p>
-      </div>
-
-      <div class="cv-section">
-        <h3>Experience</h3>
-
-        <div class="cv-role">
-          <span class="r-title">IT Systems Manager &amp; Full-Stack Engineer &middot; <em>Oneness Bilingual School</em></span>
-          <span class="r-date">Apr 2026 &ndash; Present</span>
-        </div>
-        <ul class="cv-bullets">
-          <li>Built the agent layer that keeps role data clean &mdash; 5 TypeScript modules under <code>src/lib/agents/</code> plus a one-shot migration renaming legacy <code>"planning"</code> to <code>head_of_academics</code> across the live database.</li>
-          <li>Ran security audit via self-written <code>erp-audit.mjs</code> &mdash; 12 checks. Closed three critical gaps before they reached parents.</li>
-          <li>Integrated ZKBio Zlink facial attendance across 3 campuses. Traced "no late flags" to 3 compounding causes (Check-In Period After Work = 0, Calculate never run, gate device as Access Device).</li>
-          <li>Designed OBS Computer Science scope-and-sequence (P1&ndash;P6) plus EY unplugged coding mapped to Code.org CS Fundamentals.</li>
-          <li>Wrote the 60-page ERP Staff Handbook v2.1 &mdash; single SOP across all 3 campuses.</li>
-          <li>Owned VPS deployment: PM2, Cloudflare, MinIO, Redis, cron-driven Postgres backups with offsite copies.</li>
-        </ul>
-
-        <div class="cv-role">
-          <span class="r-title">Information Coordinator (IT) &middot; <em>Beaconhouse Yamsaard Ladprao</em></span>
-          <span class="r-date">Feb 2025 &ndash; Mar 2026</span>
-        </div>
-        <ul class="cv-bullets">
-          <li>Stood up the campus network on Aruba Central &mdash; switches, APs, VLAN segmentation, per-profile content filtering.</li>
-          <li>Rolled out the unified employee + student ID system.</li>
-          <li>Approved Google Workspace for Education and Microsoft 365 A1 for the school.</li>
-        </ul>
-
-        <div class="cv-role">
-          <span class="r-title">Concurrent IT &amp; Curriculum Contracts &middot; <em>LittleGaia &middot; BIS &middot; Junior Achievement Thailand</em></span>
-          <span class="r-date">Feb 2025 &ndash; Mar 2026</span>
-        </div>
-        <ul class="cv-bullets">
-          <li>Deployed Eskooly Pro for LittleGaia and BIS &mdash; tenant setup, user provisioning, academic structure modelling, staff training.</li>
-          <li>Part-time IT for Junior Achievement Thailand. Designed and translated the Quirky curriculum (EN&harr;TH).</li>
-        </ul>
-
-        <div class="cv-role">
-          <span class="r-title">Multidisciplinary Science Educator &middot; <em>Sisaket Wittayalai School</em></span>
-          <span class="r-date">May 2024 &ndash; Feb 2025</span>
-        </div>
-        <ul class="cv-bullets">
-          <li>Biology, Chemistry, Geology, Astronomy in English. Research site for the PEMJ publication.</li>
-        </ul>
-
-        <div class="cv-role">
-          <span class="r-title">Earlier educator roles &middot; <em>Biology, Chemistry, English</em></span>
-          <span class="r-date">2017 &ndash; 2024</span>
-        </div>
-      </div>
-
-      <div class="cv-section">
-        <h3>Education &amp; Credentials</h3>
-        <p style="margin-bottom: 6px;"><strong>MA in Education (Biology Teaching)</strong> &middot; <em>Marinduque State University, Philippines</em></p>
-        <p style="margin-bottom: 6px;"><strong>BSEd, Biological Sciences</strong> &middot; <em>University of Negros Occidental &mdash; Recoletos, Philippines</em></p>
-        <p style="margin-bottom: var(--space-3);"><strong>Programming &amp; CS foundations</strong> &middot; <em>Codecademy, freeCodeCamp, self-directed (ongoing)</em></p>
-        <p style="font-size: 0.9rem; color: var(--ink-soft);">Professional Teaching License (Philippines, PRC) &middot; Microsoft STEM Education Certified Educator &middot; Code.org, CodeHS, Magic School AI Certified Teacher</p>
-      </div>
-
-      <div class="cv-section">
-        <h3>Publication</h3>
-        <p style="font-size: 0.9rem; color: var(--ink-2);">Agravante, H. T. &amp; Labay, P. M. (2026). &ldquo;Spiral Progression Approach in English-Medium Science Instruction.&rdquo; <em>Psychology and Education: A Multidisciplinary Journal</em> (PEMJ), Vol. 54(4).</p>
-      </div>
-    </div>
-
-    <div class="cv-actions">
-      <a class="btn primary" href="Harvee_Agravante_CV.pdf" download>Download CV (.pdf)</a>
-      <button class="btn" onclick="window.print()">Print / Save as PDF</button>
-    </div>
-
-  </section>
-
-  <!-- ═════════════ 06 · CONTACT ═════════════ -->
-  <section role="tabpanel" id="panel-contact" aria-labelledby="tab-contact">
-
+<section class="section" id="research" aria-labelledby="research-h">
+  <div class="wrap">
     <div class="section-head">
-      <span class="section-num">§ 06</span>
-      <h2>Get in <em>Touch</em></h2>
+      <span class="kicker">Research &amp; review</span>
+      <h2 id="research-h">Published research and peer review</h2>
     </div>
-
-    <p style="max-width: 60ch; color: var(--ink-2); line-height: 1.7;">For technical service management opportunities, ERP / SIS consulting, or research collaboration &mdash; reach out via any of the channels below. Bangkok-based, open to remote and hybrid arrangements across the region.</p>
-
-    <div class="contact-grid">
-      <div class="contact-card">
-        <div class="c-label">Email</div>
-        <div class="c-val"><a href="mailto:agp.rc.783@proton.me">agp.rc.783@proton.me</a></div>
+    <ul class="pubs">
+      <li class="pub">
+        <h3><a href="https://doi.org/10.70838/pemj.640804" rel="noopener noreferrer">Development and evaluation of TARA: a privacy-preserving zero-trust student information system with verifiable auditing for multi-campus educational data governance</a></h3>
+        <p class="meta">Agravante, H. (2026). <em>Psychology and Education: A Multidisciplinary Journal</em>, 64(8), 1011–1025. doi:10.70838/pemj.640804</p>
+      </li>
+      <li class="pub">
+        <h3><a href="https://doi.org/10.70838/pemj.540404" rel="noopener noreferrer">Implementation of the spiral progression approach in an English-medium science curriculum and the mastery of science concepts among Grade 10 students of Sisaket Wittayalai School, Kingdom of Thailand</a></h3>
+        <p class="meta">Agravante, H., &amp; Labay, P. M. (2026). <em>Psychology and Education: A Multidisciplinary Journal</em>, 54(4), 454–464. doi:10.70838/pemj.540404</p>
+      </li>
+    </ul>
+    <div class="two-col">
+      <div class="pub">
+        <h3>Peer reviewer, IJROMS</h3>
+        <p>Appointed 21 June 2026. Three double-blind reviews, each awarded a Certificate of Excellence in Reviewing.</p>
       </div>
-      <div class="contact-card">
-        <div class="c-label">LinkedIn</div>
-        <div class="c-val"><a href="https://linkedin.com/in/kimharvee" target="_blank" rel="noopener">/in/kimharvee</a></div>
-      </div>
-      <div class="contact-card">
-        <div class="c-label">GitHub</div>
-        <div class="c-val"><a href="https://github.com/kimharvee" target="_blank" rel="noopener">/kimharvee</a></div>
-      </div>
-      <div class="contact-card">
-        <div class="c-label">Live Project</div>
-        <div class="c-val"><a href="https://erp.oneness.ac.th" target="_blank" rel="noopener">erp.oneness.ac.th</a></div>
-      </div>
-      <div class="contact-card">
-        <div class="c-label">Walkthrough</div>
-        <div class="c-val"><a href="https://youtu.be/I-XD-yMaFyY" target="_blank" rel="noopener">5-min ERP tour</a></div>
-      </div>
-      <div class="contact-card">
-        <div class="c-label">Location</div>
-        <div class="c-val">Bangkok &middot; Thailand</div>
+      <div class="pub">
+        <h3>Education &amp; languages</h3>
+        <p>MA Education, Biology Teaching — Marinduque State University, May 2026<br>BSEd Biological Science — UNO-R, March 2012</p>
+        <p>English C2 (EF SET 84/100, Nov 2026) · Filipino, native · Thai, working · Spanish, elementary</p>
       </div>
     </div>
+  </div>
+</section>
 
-  </section>
+<section class="section" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Contact</span>
+      <h2 id="contact-h">Let's talk</h2>
+    </div>
+    <div class="contact">
+      <p class="big">If you need someone who builds it, proves it and stays with it, write to me.</p>
+      <dl>
+        <dt>Email</dt><dd><a href="mailto:kimril@pm.me">kimril@pm.me</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/kimharvee" rel="noopener noreferrer">github.com/kimharvee</a></dd>
+        <dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/kimharvee" rel="noopener noreferrer">linkedin.com/in/kimharvee</a></dd>
+        <dt>Location</dt><dd>Nonthaburi, Thailand (Bangkok metropolitan)</dd>
+        <dt>CV</dt><dd><a href="Harvee_Agravante_CV.pdf" type="application/pdf">Harvee_Agravante_CV.pdf</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
 
 </main>
 
 <footer>
-  <div>&copy; 2026 Harvee T. Agravante &middot; All Rights Reserved</div>
-  <div class="colophon">Set in <em>Fraunces</em>, <em>Lora</em>, and <em>JetBrains Mono</em>. Hand-coded in Bangkok.</div>
+  <div class="wrap">
+    <p>© 2026 Harvee Agravante</p>
+    <p>No trackers, no third-party scripts, no external fonts.</p>
+  </div>
 </footer>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     SCRIPTS — tab switcher with keyboard navigation, hash routing
-     ═══════════════════════════════════════════════════════════════════ -->
-<script>
-(function () {
-  'use strict';
-
-  const tabs = document.querySelectorAll('[role="tab"]');
-  const panels = document.querySelectorAll('[role="tabpanel"]');
-
-  function switchTab(tabIdOrName) {
-    // Accept either 'cap' (suffix of #tab-cap) or 'capabilities' (suffix of #panel-capabilities)
-    let targetTab = document.getElementById('tab-' + tabIdOrName);
-    // If not found by tab-{name}, look for a panel and find its controlling tab
-    if (!targetTab) {
-      const panel = document.getElementById('panel-' + tabIdOrName);
-      if (panel) {
-        targetTab = document.querySelector(`[aria-controls="${panel.id}"]`);
-      }
-    }
-    if (!targetTab) return;
-
-    const panelId = targetTab.getAttribute('aria-controls');
-    const targetPanel = document.getElementById(panelId);
-    if (!targetPanel) return;
-
-    tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
-    panels.forEach(p => p.classList.remove('active'));
-
-    targetTab.setAttribute('aria-selected', 'true');
-    targetPanel.classList.add('active');
-
-    // Use the panel suffix in the hash (more user-friendly)
-    const hashName = panelId.replace('panel-', '');
-    if (history.replaceState) {
-      history.replaceState(null, '', '#' + hashName);
-    }
-
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-
-  // Expose globally for inline onclick
-  window.switchTab = switchTab;
-
-  // Click handlers
-  tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      // Use the panel id (from aria-controls) for routing
-      const panelId = tab.getAttribute('aria-controls');
-      const name = panelId.replace('panel-', '');
-      switchTab(name);
-    });
-
-    // Arrow key navigation between tabs (accessibility)
-    tab.addEventListener('keydown', (e) => {
-      const idx = Array.from(tabs).indexOf(tab);
-      let next = null;
-      if (e.key === 'ArrowRight') next = tabs[(idx + 1) % tabs.length];
-      if (e.key === 'ArrowLeft')  next = tabs[(idx - 1 + tabs.length) % tabs.length];
-      if (e.key === 'Home')       next = tabs[0];
-      if (e.key === 'End')        next = tabs[tabs.length - 1];
-      if (next) {
-        e.preventDefault();
-        next.focus();
-        const panelId = next.getAttribute('aria-controls');
-        switchTab(panelId.replace('panel-', ''));
-      }
-    });
-  });
-
-  // Open from URL hash on load (#work, #cv, #capabilities, etc.)
-  const hash = window.location.hash.replace('#', '');
-  if (hash) {
-    switchTab(hash);  // switchTab handles both 'cap' and 'capabilities' inputs
-  }
-
-  // Year in footer auto-update
-  document.querySelector('footer > div').innerHTML =
-    '&copy; ' + new Date().getFullYear() + ' Harvee T. Agravante &middot; All Rights Reserved';
-})();
-</script>
-
 </body>
 </html>
